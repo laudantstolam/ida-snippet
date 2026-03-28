@@ -1,12 +1,13 @@
 ### Ida snippets for token thief
 please...i...need more Opus token TvT
+
 open for work and donation
 
-### Vibe func
+### Feature
 - `vibeida.py` simple plugin to add comment with ollama / chatgpt in a light archive
 - Trigger: `F3`
-- no selection = current 
-- function, selection = expand to enclosing function
+- no selection = add comment to dcurrent function
+- selection = expand to enclosing function
 
 ### Inspirstion
 - https://gitee.com/cutecuteyu/ida-ollama
